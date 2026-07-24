@@ -6,7 +6,7 @@ const projects = [
         tags: ["Python", "FastAPI", "OpenAI", "React"],
         github: "https://github.com/suselyt/ai-chatbot",
         demo: "https://suselyt.github.io/ai-chatbot/",
-        image: "/projects/ai-chat1.jpg"
+        images: ["/projects/ai-chat1.jpg", "/projects/ai-chat2.png"]
     }
 ]
 
